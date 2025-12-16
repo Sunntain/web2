@@ -1,0 +1,55 @@
+/* Цвета для виджета валют */
+.widget-currency::before {
+    background: var(--gradient-warning);
+}
+
+/* Специфичные стили для виджета валют */
+.currency-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.currency-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+}
+
+.currency-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateX(5px);
+}
+
+.currency-name {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.currency-rate {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--text-primary);
+}
+
+.currency-change {
+    font-weight: 600;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+.currency-change.positive {
+    background: rgba(78, 205, 196, 0.2);
+    color: var(--accent-success);
+}
+
+.currency-change.negative {
+    background: rgba(255, 107, 107, 0.2);
+    color: var(--accent-danger);
+}

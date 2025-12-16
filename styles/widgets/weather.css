@@ -1,0 +1,37 @@
+/* Цвета для виджета погоды */
+.widget-weather::before {
+    background: var(--gradient-success);
+}
+
+/* Специфичные стили для виджета погоды */
+.weather-info {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.weather-icon {
+    font-size: 3.5rem;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+}
+
+.weather-temp {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--text-primary);
+}
+
+.weather-desc {
+    color: var(--text-secondary);
+    text-transform: capitalize;
+    font-size: 1.1rem;
+}
+
+.weather-details {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}

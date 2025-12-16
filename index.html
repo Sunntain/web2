@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адаптивная панель виджетов</title>
+    
+    <!-- Основные стили -->
+    <link rel="stylesheet" href="styles/main.css">
+    
+    <!-- Стили виджетов -->
+    <link rel="stylesheet" href="styles/widgets/weather.css">
+    <link rel="stylesheet" href="styles/widgets/currency.css">
+    <link rel="stylesheet" href="styles/widgets/quote.css">
+    <link rel="stylesheet" href="styles/widgets/timer.css">
+    <link rel="stylesheet" href="styles/widgets/notes.css">
+    <link rel="stylesheet" href="styles/widgets/tic-tac-toe.css">
+    
+    <!-- Стили для Drag & Drop -->
+    <link rel="stylesheet" href="styles/drag-drop.css">
+    <!-- Иконка (чтобы не было ошибки 404) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+</head>
+<body>
+    <header class="header">
+        <h1>Мои виджеты</h1>
+        <div class="header-controls">
+            <button class="add-widget-btn" id="showWidgetsModal">+ Добавить виджет</button>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="widgets-grid" id="widgetsGrid">
+            <!-- Виджеты будут добавляться сюда динамически -->
+        </div>
+    </main>
+
+    <!-- Модальное окно выбора виджетов -->
+    <div class="modal" id="widgetsModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Доступные виджеты</h2>
+                <button class="close-btn" id="closeModal">&times;</button>
+            </div>
+            <div class="widgets-list" id="availableWidgets">
+                <!-- Список доступных виджетов -->
+            </div>
+        </div>
+    </div>
+
+    <!-- В head или перед закрывающим тегом body -->
+
+<!-- 1. Утилиты (должны быть ПЕРВЫМИ) -->
+<script src="js/utils/helpers.js"></script>
+<script src="js/utils/api.js"></script>
+
+<!-- 2. Основные классы -->
+<script src="js/core/StorageManager.js"></script>
+<script src="js/core/DragManager.js"></script>
+
+<!-- 3. Виджеты -->
+<script src="js/widgets/WeatherWidget.js"></script>
+<script src="js/widgets/CurrencyWidget.js"></script>
+<script src="js/widgets/QuoteWidget.js"></script>
+<script src="js/widgets/TimerWidget.js"></script>
+<script src="js/widgets/NotesWidget.js"></script>
+<script src="js/widgets/TicTacToeWidget.js"></script>
+<script src="js/widgets/JokeWidget.js"></script>
+
+<!-- 4. WidgetManager должен быть ПОСЛЕ всех зависимостей -->
+<script src="js/core/WidgetManager.js"></script>
+
+<!-- 5. Главный файл должен быть ПОСЛЕДНИМ -->
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+/* Цвета для виджета цитат */
+.widget-quote::before {
+    background: var(--gradient-secondary);
+}
+
+/* Специфичные стили для виджета цитат */
+.quote-content {
+    font-style: italic;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    border-left: 4px solid var(--accent-secondary);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.quote-author {
+    text-align: right;
+    font-weight: 600;
+    color: var(--accent-secondary);
+    margin-top: 1rem;
+    font-size: 1rem;
+}

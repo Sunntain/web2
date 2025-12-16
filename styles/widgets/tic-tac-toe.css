@@ -1,0 +1,139 @@
+/* Цвета для виджета крестики-нолики */
+.widget-tic-tac-toe::before {
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+
+/* Стили для игры */
+.tic-tac-toe-container {
+    text-align: center;
+}
+
+.game-info {
+    margin-bottom: 1rem;
+}
+
+.current-player {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.player-X {
+    color: #ff6b6b;
+    font-weight: bold;
+}
+
+.player-O {
+    color: #4ecdc4;
+    font-weight: bold;
+}
+
+.scores {
+    display: flex;
+    justify-content: space-around;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.score-x {
+    color: #ff6b6b;
+}
+
+.score-o {
+    color: #4ecdc4;
+}
+
+.score-draw {
+    color: var(--text-muted);
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    margin: 1rem auto;
+    max-width: 200px;
+    background: var(--border-color);
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.cell {
+    aspect-ratio: 1;
+    background: var(--bg-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+.cell:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.cell:active {
+    transform: scale(0.95);
+}
+
+.game-controls {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.game-over {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.game-result {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--accent-primary);
+}
+
+/* Анимации для ходов */
+@keyframes popIn {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.cell span {
+    animation: popIn 0.2s ease-out;
+}
+
+/* Адаптивность для мобильных */
+@media (max-width: 768px) {
+    .game-board {
+        max-width: 180px;
+    }
+    
+    .cell {
+        font-size: 1.3rem;
+    }
+    
+    .game-controls {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .game-controls .btn {
+        width: 100%;
+        max-width: 200px;
+    }
+}
